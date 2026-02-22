@@ -126,12 +126,6 @@ function App() {
 }`}
           language="tsx"
         />
-
-        <div style={{ marginTop: "16px", padding: "16px", background: "var(--sl-info-soft)", border: "1px solid var(--sl-info)", borderRadius: "var(--sl-radius-1)" }}>
-          <div style={{ fontSize: "14px", color: "var(--sl-text)", lineHeight: "1.6" }}>
-            <strong>💡 Tip:</strong> You can also use CSS variables directly in your styles: <code style={{ background: "var(--sl-surface)", padding: "2px 6px", borderRadius: "4px" }}>var(--sl-primary)</code>. JavaScript tokens are useful when you need dynamic values or calculations.
-          </div>
-        </div>
       </section>
 
       {/* Components */}
@@ -653,6 +647,20 @@ document.documentElement.dataset.theme = 'hc';`}
               </div>
               <div style={{ fontSize: "12px", color: "var(--sl-primary)", fontWeight: "var(--sl-font-weight-bold)" }}>
                 Go to home →
+              </div>
+            </div>
+          </Link>
+
+          <Link to="/resources" style={{ textDecoration: "none" }}>
+            <div style={{ padding: "16px", background: "var(--sl-surface-2)", border: "1px solid var(--sl-border)", borderRadius: "var(--sl-radius-1)", transition: "all 0.2s ease", cursor: "pointer" }} className="resourceCardHover">
+              <div style={{ fontSize: "16px", fontWeight: "var(--sl-font-weight-bold)", marginBottom: "8px", color: "var(--sl-text)" }}>
+                📦 Resources
+              </div>
+              <div style={{ fontSize: "14px", color: "var(--sl-text-light)", marginBottom: "12px" }}>
+                Design resources, templates, and premium features
+              </div>
+              <div style={{ fontSize: "12px", color: "var(--sl-primary)", fontWeight: "var(--sl-font-weight-bold)" }}>
+                See Resources →
               </div>
             </div>
           </Link>
